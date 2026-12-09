@@ -13,6 +13,7 @@
 - [意识、连续性与信息传递：早期论述摘录](sources/early-consciousness-notes.md)
 - [情感的信息过程、主体与爱的能力](notes/emotion-process-and-autonomy.md)
 - [信息压缩、认知与选择性保留](notes/information-compression-and-cognition.md)
+- [创造、差异与生成能力的价值](notes/creation-and-generative-abundance.md)
 
 ## 整理说明
 
