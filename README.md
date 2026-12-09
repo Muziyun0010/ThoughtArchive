@@ -14,6 +14,7 @@
 - [情感的信息过程、主体与爱的能力](notes/emotion-process-and-autonomy.md)
 - [信息压缩、认知与选择性保留](notes/information-compression-and-cognition.md)
 - [创造、差异与生成能力的价值](notes/creation-and-generative-abundance.md)
+- [AI时代的认知外包、欲望与目标生成](notes/cognition-desire-and-goal-generation.md)
 
 ## 整理说明
 
