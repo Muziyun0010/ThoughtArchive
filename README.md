@@ -16,6 +16,7 @@
 - [创造、差异与生成能力的价值](notes/creation-and-generative-abundance.md)
 - [AI时代的认知外包、欲望与目标生成](notes/cognition-desire-and-goal-generation.md)
 - [人机认知趋同与人工个体的意义](notes/ai-cognitive-convergence-and-artificial-individuals.md)
+- [思想、理论与形式化](notes/thought-and-theory-formalization.md)
 
 ## 整理说明
 
