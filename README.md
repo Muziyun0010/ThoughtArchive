@@ -18,6 +18,7 @@
 - [人机认知趋同与人工个体的意义](notes/ai-cognitive-convergence-and-artificial-individuals.md)
 - [思想、理论与形式化](notes/thought-and-theory-formalization.md)
 - [思想的生长、灵感与思想消费](notes/inspiration-and-thought-consumption.md)
+- [局部语义操作与开放式认知活动](notes/local-semantic-operations-and-open-cognition.md)
 
 ## 整理说明
 
