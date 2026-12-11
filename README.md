@@ -19,6 +19,7 @@
 - [思想、理论与形式化](notes/thought-and-theory-formalization.md)
 - [思想的生长、灵感与思想消费](notes/inspiration-and-thought-consumption.md)
 - [单次语义活动与认知连续性的割裂](notes/local-semantic-operations-and-open-cognition.md)
+- [长期存在的行为可能性与认知语境](notes/latent-action-possibilities-and-context.md)
 
 ## 整理说明
 
