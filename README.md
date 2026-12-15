@@ -20,6 +20,8 @@
 - [思想的生长、灵感与思想消费](notes/inspiration-and-thought-consumption.md)
 - [单次语义活动与认知连续性的割裂](notes/local-semantic-operations-and-open-cognition.md)
 - [长期存在的行为可能性与认知语境](notes/latent-action-possibilities-and-context.md)
+- [实时交互、微决策与模型架构](notes/real-time-interaction-and-model-computation.md)
+- [数学结构、认知容量与信息处理能力](notes/mathematics-information-processing-and-human-value.md)
 
 ## 整理说明
 
