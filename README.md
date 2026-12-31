@@ -23,6 +23,8 @@
 - [实时交互、微决策与模型架构](notes/real-time-interaction-and-model-computation.md)
 - [数学结构、认知容量与信息处理能力](notes/mathematics-information-processing-and-human-value.md)
 
+- [AI 的创造能力、自主性与文化生产的集中化](notes/ai-creativity-and-cultural-production.md)
+
 ## 整理说明
 
 区分作者原话、编辑整理与待研究问题。保留原始论述，后续修订通过 Git 记录。历史文件的修改日期不等于观点的首次形成日期。
