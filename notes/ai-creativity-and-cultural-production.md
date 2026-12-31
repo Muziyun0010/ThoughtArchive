@@ -89,3 +89,17 @@
 - 若研究文化生产的制度设计，应区分模型的认知能力、委托活动的自主性、复制及并行规模、分发机会与主体权利。讨论中的改革构想尚未形成作者认可的具体政策。
 
 以上延伸用于保留可继续考察的问题。归档未附带对个人、公司或现实案例的未核实指控，未把讨论中的趋势推测视为已经证实的事实。
+
+## 七、外部文献对照（2027-01-01，编辑检索）
+
+以下材料是讨论结束后的外部检索结果，仅用于对照、检验及延伸问题，不作为原讨论的来源，也不主张作者与外部研究具有完全一致的结论。
+
+- **文化生产集中化与可发现性**：[UNESCO 2026 全球文化政策报告发布说明](https://www.unesco.org/en/articles/creators-face-projected-global-revenue-losses-24-2028-new-unesco-report-shows)指出平台市场集中与不透明的推荐机制使知名度较低的创作者边缘化。[UNESCO AI 与文化独立专家组报告（2025）](https://www.unesco.org/sites/default/files/medias/fichiers/2025/09/CULTAI_Report%20of%20the%20Independent%20Expert%20Group%20on%20Artificial%20Intelligence%20and%20Culture%20%28final%20online%20version%29%201.pdf)，尤其第33、38页，进一步讨论平台依赖、算法同质化、文化资源抽取及内容、市场、收入集中。
+- **注意力挤出**：Sueyoul Kim、Ginger Zhe Jin、Eungik Lee，[Does Generative AI Crowd Out Human Creators? Evidence from Pixiv](https://doi.org/10.3386/w34733)，NBER 工作论文，2026-01。研究观察到已有非主要使用 AI 的画师投稿与收藏量减少，并出现避开 AI 内容集中的标签的行为。不能直接据此推断所有新人进入市场的概率。
+- **创作自主性与多样性**：Sarah H. Wu 等，[Perceived human agency and AI-assisted idea generation](https://doi.org/10.1016/j.yjoc.2026.100142)，Journal of Creativity，2026-12 卷期。符合实验指示的低人类自主性组出现创意趋同；整体个体创意评价没有显著差别。Chenyi Li 等，[What Is the Role for Humans in Creative Writing? Creativity and Diversity in Human-AI Collaboration](https://arxiv.org/abs/2610.37916)，2026-10-27 预印本。纯 AI 写作链在实验中创意评分高而多样性低，人类参与构思阶段可兼顾创意与多样性。两项研究并不证明所有艺术领域或所有模型都会产生相同结果。
+- **新人职业入口**：英国政府创意产业 AI Champion Sally Davies 的 [AI Adoption Plan: Creative Industries](https://www.gov.uk/government/publications/ai-champions-ai-adoption-plans/ai-adoption-plan-creative-industries)（计划于2026年6月发布）指出初级任务自动化可能削弱职业成长路径，并倡导增强型应用。2026-12-07 发布的 [Creative Industries Jobs Plan](https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan)继续讨论入行路径。此处关注职业成长，与公共文化平台的曝光机会并不完全等同。
+- **近期产业观察**：[Deezer 2026-12 公告](https://newsroom-deezer.com/2026/12/deezer-activates-ai-music-filter/)称每日接收近九万首纯 AI 曲目，峰值日占新增曲目超过一半，并提供全 AI 曲目过滤选项；供给份额不等于收听份额。[第一财经 2026-12-08 转引 DataEye](https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcmkmn6033506.shtml)报道，2026年10月抖音集团端原生 AI 短剧样本中91.6%的作品当月新增播放不超过百万，0.31%破亿；[投中网 2026-12-04](https://www.chinaventure.com.cn/news/78-20261204-394336.html)引用酱油文化创始人黄浩南的产量与账单数据，提示产能扩大未必带来同比例收入增长。上述行业数据不足以独立证明市场垄断。
+- **商业策略上的对应趋势**：[Deloitte 2026 Media & Entertainment Industry Outlook](https://www.deloitte.com/global/en/insights/industry/technology/technology-media-telecom-outlooks/media-entertainment-industry-outlook.html)建议借助生成式 AI、受众数据和短内容实验优化投资及作品开发，并预见内容供给膨胀可能使优质作品难以被发现。
+- **技术界对照**：[Stanford AI100 2026 报告：AI、娱乐与创意经济](https://ai100.stanford.edu/reports/2026-report/standing-questions/sq9-what-are-most-promising-opportunities-ai)同时讨论参与门槛降低、内容数量与质量，以及创意产业劳动影响的不确定性。[李飞飞与 Walter Isaacson 的访谈（2026年末）](https://www.youtube.com/watch?v=S76poWRwgtE)强调艺术家等不同群体应参与 AI 技术的发展，不应放弃自身的能动性。
+
+截至本次检索，上述材料已为讨论的若干环节提供独立证据或政策参照；尚未找到将后 AI 时代的娱乐生产转向、文化生产集中、新艺术家的成长机会，以及工具型 AI 与具有独立社会地位的人工个体之区分完整结合起来的同一论述。该检索不构成思想优先权或独创性的证明。
